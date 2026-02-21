@@ -25,7 +25,7 @@ const UpdateArticle = () => {
   const { data: article, isLoading } = useQuery({
     queryKey: ["article", id],
     queryFn: () =>
-      fetch(`http://localhost:5000/articles/${id}`).then(res => res.json()),
+      fetch(`https://assignment-12-server-wk0d.onrender.com/articles/${id}`).then(res => res.json()),
     onSuccess: (data) => {
       setSelectedTags(data.tags?.map(t => ({ value: t, label: t })) || []);
     }
@@ -34,7 +34,7 @@ const UpdateArticle = () => {
   const { data: publishers = [] } = useQuery({
     queryKey: ["publishers"],
     queryFn: () =>
-      fetch("http://localhost:5000/publishers").then(res => res.json())
+      fetch("https://assignment-12-server-wk0d.onrender.com/publishers").then(res => res.json())
   });
 
   const handleUpdate = async (e) => {
@@ -49,7 +49,7 @@ const UpdateArticle = () => {
       tags: selectedTags.map(t => t.value)
     };
 
-    await fetch(`http://localhost:5000/articles/${id}`, {
+    await fetch(`https://assignment-12-server-wk0d.onrender.com/articles/${id}`, {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json",

@@ -6,7 +6,7 @@ const useToken = () => {
 
   useEffect(() => {
     if (user?.email) {
-      fetch("http://localhost:5000/jwt", {
+      fetch("https://assignment-12-server-wk0d.onrender.com/jwt", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: user.email })

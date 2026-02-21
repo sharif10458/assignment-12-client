@@ -6,7 +6,7 @@ const PremiumArticles = () => {
   const { data: articles = [], isLoading } = useQuery({
     queryKey: ["premiumArticles"],
     queryFn: () =>
-      fetch("http://localhost:5000/premium-articles").then(res => res.json())
+      fetch("https://assignment-12-server-wk0d.onrender.com/premium-articles").then(res => res.json())
   });
 
   if (isLoading) return <div style={{ textAlign: "center", padding: "50px" }}>Loading...</div>;

@@ -16,7 +16,7 @@ const MyArticles = () => {
     enabled: !!user?.email,
     queryFn: () => {
       const token = localStorage.getItem("token");
-      return fetch(`http://localhost:5000/articles/my?email=${user.email}`, {
+      return fetch(`https://assignment-12-server-wk0d.onrender.com/articles/my?email=${user.email}`, {
         headers: { authorization: `Bearer ${token}` }
       }).then(res => res.json());
     }
@@ -34,7 +34,7 @@ const MyArticles = () => {
     }).then(async (result) => {
       if (result.isConfirmed) {
         const token = localStorage.getItem("token");
-        await fetch(`http://localhost:5000/articles/${id}`, {
+        await fetch(`https://assignment-12-server-wk0d.onrender.com/articles/${id}`, {
           method: "DELETE",
           headers: { authorization: `Bearer ${token}` }
         });

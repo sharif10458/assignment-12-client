@@ -36,7 +36,7 @@ const Login = () => {
       const result = await googleLogin();
       const user = result.user;
 
-      await fetch("http://localhost:5000/users", {
+      await fetch("https://assignment-12-server-wk0d.onrender.com/users", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

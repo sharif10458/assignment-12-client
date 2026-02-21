@@ -12,7 +12,7 @@ const AllUsers = () => {
     queryKey: ["allUsers"],
     queryFn: () => {
       const token = localStorage.getItem("token");
-      return fetch("http://localhost:5000/users", {
+      return fetch("https://assignment-12-server-wk0d.onrender.com/users", {
         headers: { authorization: `Bearer ${token}` }
       }).then(res => res.json());
     }
@@ -34,7 +34,7 @@ const AllUsers = () => {
     }).then(async (result) => {
       if (result.isConfirmed) {
         const token = localStorage.getItem("token");
-        await fetch(`http://localhost:5000/users/admin/${id}`, {
+        await fetch(`https://assignment-12-server-wk0d.onrender.com/users/admin/${id}`, {
           method: "PATCH",
           headers: { authorization: `Bearer ${token}` }
         });

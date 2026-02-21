@@ -28,7 +28,7 @@ const AddPublisher = () => {
       const logoUrl = await uploadImage(imageFile);
       const token = localStorage.getItem("token");
 
-      await fetch("http://localhost:5000/publishers", {
+      await fetch("https://assignment-12-server-wk0d.onrender.com/publishers", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

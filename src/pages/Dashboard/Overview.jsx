@@ -7,7 +7,7 @@ const Overview = () => {
     queryKey: ["allArticlesAdmin"],
     queryFn: () => {
       const token = localStorage.getItem("token");
-      return fetch("http://localhost:5000/articles/all", {
+      return fetch("https://assignment-12-server-wk0d.onrender.com/articles/all", {
         headers: { authorization: `Bearer ${token}` }
       }).then(res => res.json());
     }

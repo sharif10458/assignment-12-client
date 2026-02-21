@@ -15,7 +15,7 @@ const AllArticlesAdmin = () => {
     queryKey: ["allArticlesAdmin"],
     queryFn: () => {
       const token = localStorage.getItem("token");
-      return fetch("http://localhost:5000/articles/all", {
+      return fetch("https://assignment-12-server-wk0d.onrender.com/articles/all", {
         headers: { authorization: `Bearer ${token}` }
       }).then(res => res.json());
     }
@@ -29,7 +29,7 @@ const AllArticlesAdmin = () => {
 
   const updateArticle = async (id, data) => {
     const token = localStorage.getItem("token");
-    await fetch(`http://localhost:5000/articles/${id}`, {
+    await fetch(`https://assignment-12-server-wk0d.onrender.com/articles/${id}`, {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json",
@@ -66,7 +66,7 @@ const AllArticlesAdmin = () => {
     }).then(async (result) => {
       if (result.isConfirmed) {
         const token = localStorage.getItem("token");
-        await fetch(`http://localhost:5000/articles/${id}`, {
+        await fetch(`https://assignment-12-server-wk0d.onrender.com/articles/${id}`, {
           method: "DELETE",
           headers: { authorization: `Bearer ${token}` }
         });

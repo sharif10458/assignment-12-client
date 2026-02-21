@@ -1,16 +1,29 @@
-# React + Vite
+# NewsDaily - Newspaper Fullstack Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Site URL
+[https://assignment-12-newspaper-ddc97.web.app](https://assignment-12-newspaper-ddc97.web.app)
 
-Currently, two official plugins are available:
+## Admin Credentials
+- **Email:** your-admin-email@gmail.com
+- **Password:** your-admin-password
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User authentication with Email/Password and Google Sign-in
+- JWT token based private route protection
+- Trending articles section based on total views count
+- All publishers displayed on home page added by admin
+- Statistics section with animated CountUp for total, normal and premium users
+- Plans section showing free and premium subscription features
+- Admin dashboard with pie chart, bar chart and column chart using react-google-charts
+- Admin can approve, decline or make articles premium
+- Admin can add publishers with logo upload via ImgBB
+- Normal users can post only 1 article, premium users can post unlimited
+- Subscription system with 1 minute, 5 days and 10 days plans
+- Payment integration with Stripe
+- Premium articles only visible to subscribed users
+- Search and filter articles by publisher and tags
+- Responsive design for mobile, tablet and desktop
+- Sweet alert notifications for all CRUD operations
+- Auto logout from premium after subscription period ends
+- 10 second modal popup on home page for subscription promotion

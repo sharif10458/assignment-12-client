@@ -26,7 +26,7 @@ const AddArticle = () => {
   const { data: publishers = [] } = useQuery({
     queryKey: ["publishers"],
     queryFn: () =>
-      fetch("http://localhost:5000/publishers").then(res => res.json())
+      fetch("https://assignment-12-server-wk0d.onrender.com/publishers").then(res => res.json())
   });
 
   const uploadImage = async (imageFile) => {
@@ -65,7 +65,7 @@ const AddArticle = () => {
         authorPhoto: user.photoURL
       };
 
-      const res = await fetch("http://localhost:5000/articles", {
+      const res = await fetch("https://assignment-12-server-wk0d.onrender.com/articles", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

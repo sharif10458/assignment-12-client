@@ -13,13 +13,13 @@ const AllArticles = () => {
   const { data: publishers = [] } = useQuery({
     queryKey: ["publishers"],
     queryFn: () =>
-      fetch("http://localhost:5000/publishers").then(res => res.json())
+      fetch("https://assignment-12-server-wk0d.onrender.com/publishers").then(res => res.json())
   });
 
   const { data: articles = [], isLoading } = useQuery({
     queryKey: ["articles", search, publisher, tag],
     queryFn: () => {
-      let url = `http://localhost:5000/articles?`;
+      let url = `https://assignment-12-server-wk0d.onrender.com/articles?`;
       if (search) url += `search=${search}&`;
       if (publisher) url += `publisher=${publisher}&`;
       if (tag) url += `tags=${tag}&`;
@@ -31,7 +31,7 @@ const AllArticles = () => {
     queryKey: ["currentUser", user?.email],
     enabled: !!user?.email,
     queryFn: () =>
-      fetch(`http://localhost:5000/users`).then(res => res.json()).then(users =>
+      fetch(`https://assignment-12-server-wk0d.onrender.com/users`).then(res => res.json()).then(users =>
         users.find(u => u.email === user.email)
       )
   });

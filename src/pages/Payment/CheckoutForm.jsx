@@ -17,7 +17,7 @@ const CheckoutForm = ({ plan }) => {
   useEffect(() => {
     if (plan?.price) {
       const token = localStorage.getItem("token");
-      fetch("http://localhost:5000/create-payment-intent", {
+      fetch("https://assignment-12-server-wk0d.onrender.com/create-payment-intent", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -60,7 +60,7 @@ const CheckoutForm = ({ plan }) => {
       ).toISOString();
 
       const token = localStorage.getItem("token");
-      await fetch("http://localhost:5000/users/premium", {
+      await fetch("https://assignment-12-server-wk0d.onrender.com/users/premium", {
         method: "PATCH",
         headers: {
           "Content-Type": "application/json",

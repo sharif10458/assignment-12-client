@@ -9,7 +9,7 @@ const useAdmin = () => {
     enabled: !!user?.email,
     queryFn: () => {
       const token = localStorage.getItem("token");
-      return fetch(`http://localhost:5000/users/admin/${user.email}`, {
+      return fetch(`https://assignment-12-server-wk0d.onrender.com/users/admin/${user.email}`, {
         headers: { authorization: `Bearer ${token}` }
       })
         .then(res => res.json())

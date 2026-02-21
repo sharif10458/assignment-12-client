@@ -12,17 +12,17 @@ const Home = () => {
   const [showModal, setShowModal] = useState(false);
 
   useEffect(() => {
-    fetch("http://localhost:5000/trending-articles")
+    fetch("https://assignment-12-server-wk0d.onrender.com/trending-articles")
       .then(res => res.json())
       .then(data => setTrendingArticles(data))
       .catch(() => setTrendingArticles([]));
 
-    fetch("http://localhost:5000/publishers")
+    fetch("https://assignment-12-server-wk0d.onrender.com/publishers")
       .then(res => res.json())
       .then(data => setPublishers(data))
       .catch(() => setPublishers([]));
 
-    fetch("http://localhost:5000/statistics")
+    fetch("https://assignment-12-server-wk0d.onrender.com/statistics")
       .then(res => res.json())
       .then(data => setStats(data))
       .catch(() => {});

@@ -9,12 +9,12 @@ const ArticleDetails = () => {
   const { data: article, isLoading } = useQuery({
     queryKey: ["article", id],
     queryFn: () =>
-      fetch(`http://localhost:5000/articles/${id}`).then(res => res.json())
+      fetch(`https://assignment-12-server-wk0d.onrender.com/articles/${id}`).then(res => res.json())
   });
 
   useEffect(() => {
     if (id) {
-      fetch(`http://localhost:5000/articles/view/${id}`, { method: "PATCH" });
+      fetch(`https://assignment-12-server-wk0d.onrender.com/articles/view/${id}`, { method: "PATCH" });
     }
   }, [id]);
 
