@@ -1,0 +1,112 @@
+.subscription-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-bottom: 60px;
+}
+
+.subscription-banner {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  padding: 70px 40px;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 50px;
+}
+
+.subscription-banner h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.subscription-banner h1 span {
+  color: #e63946;
+}
+
+.subscription-banner p {
+  font-size: 17px;
+  color: #cccccc;
+}
+
+.subscription-form-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin: 0 auto 40px;
+}
+
+.subscription-form-box h2 {
+  font-size: 24px;
+  color: #1a1a2e;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.price-display {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #e63946;
+  margin: 15px 0;
+}
+
+.price-display span {
+  font-size: 16px;
+  color: #999;
+  font-weight: 400;
+}
+
+.payment-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.payment-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.payment-box h2 {
+  font-size: 24px;
+  color: #1a1a2e;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.card-element-box {
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background: #c1121f;
+}
+
+.pay-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.payment-error {
+  color: #e63946;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-align: center;
+}
